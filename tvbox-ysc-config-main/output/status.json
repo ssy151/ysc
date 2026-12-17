@@ -1,0 +1,165 @@
+{
+  "updated_at": "2026-12-17 10:44:30",
+  "repo": "oiybu/tvbox-ysc-config",
+  "sources": [
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "ok": true,
+      "used_url": "http://肥猫.net/tv",
+      "error": null
+    },
+    {
+      "id": "fantaiying",
+      "name": "饭太硬",
+      "ok": false,
+      "used_url": null,
+      "error": "HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80): Max retries exceeded with url: /tv (Caused by NameResolutionError(\"HTTPConnection(host='www.xn--sss604efuw.xyz', port=80): Failed to resolve 'www.xn--sss604efuw.xyz' ([Errno -2] Name or service not known)\"))"
+    },
+    {
+      "id": "wangerxiao",
+      "name": "王二小",
+      "ok": true,
+      "used_url": "https://d.kstore.dev/download/9280/wex.json",
+      "error": null
+    },
+    {
+      "id": "laoliubei",
+      "name": "老刘备",
+      "ok": true,
+      "used_url": "https://raw.liucn.cc/box/m.json",
+      "error": null
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "ok": true,
+      "used_url": "https://szyyds.cn/tv/x.json",
+      "error": null
+    },
+    {
+      "id": "ouge",
+      "name": "讴歌",
+      "ok": true,
+      "used_url": "(缓存)",
+      "error": "HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Max retries exceeded with url: /m/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--dkw0c.v.nxog.top'. (_ssl.c:1018)\")))",
+      "cached": true
+    },
+    {
+      "id": "4k",
+      "name": "4K小盒子",
+      "ok": true,
+      "used_url": "http://xhztv.top/4k.json",
+      "error": null
+    },
+    {
+      "id": "xiaohezi",
+      "name": "小盒子单仓",
+      "ok": true,
+      "used_url": "http://xhztv.top/xhz",
+      "error": null
+    },
+    {
+      "id": "shiguang",
+      "name": "拾光多仓",
+      "ok": true,
+      "used_url": "http://xmbjm.fh4u.org/dc.txt",
+      "error": null
+    },
+    {
+      "id": "tinghao",
+      "name": "挺好分享多仓",
+      "ok": true,
+      "used_url": "http://ztha.top/TVBox/GYCK.json",
+      "error": null
+    },
+    {
+      "id": "jieluntan",
+      "name": "极恶论坛",
+      "ok": true,
+      "used_url": "https://jijietvbox.lol/jieTVbox/jieluntan.json",
+      "error": null
+    },
+    {
+      "id": "fty",
+      "name": "fty",
+      "ok": true,
+      "used_url": "https://jijietvbox.lol/tv/fty.json",
+      "error": null
+    },
+    {
+      "id": "xiaosa",
+      "name": "小撒",
+      "ok": true,
+      "used_url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "error": null
+    },
+    {
+      "id": "aowu",
+      "name": "嗷呜",
+      "ok": true,
+      "used_url": "https://jijietvbox.lol/tv/aowu.json",
+      "error": null
+    },
+    {
+      "id": "niuer",
+      "name": "牛儿",
+      "ok": true,
+      "used_url": "https://jijietvbox.lol/tv/niuer.json",
+      "error": null
+    },
+    {
+      "id": "ctys",
+      "name": "CT影视",
+      "ok": true,
+      "used_url": "https://www.cttv.vip/ys/json/ctys.json",
+      "error": null
+    },
+    {
+      "id": "xiaohuban",
+      "name": "小湖伴",
+      "ok": true,
+      "used_url": "https://jijietvbox.lol/tv/xiaohuban.json",
+      "error": null
+    },
+    {
+      "id": "jieluntan_cns",
+      "name": "极恶论坛CNS",
+      "ok": true,
+      "used_url": "https://jijietvbox.lol/jieluntan-cns.json",
+      "error": null
+    },
+    {
+      "id": "clun",
+      "name": "clun",
+      "ok": true,
+      "used_url": "https://clun.top/box.json",
+      "error": null
+    },
+    {
+      "id": "cnb_jsm",
+      "name": "CNB-jsm",
+      "ok": true,
+      "used_url": "https://cnb.cool/fish2035/pg/-/git/raw/main/jsm.json",
+      "error": null
+    },
+    {
+      "id": "wangxiaoer",
+      "name": "王小二",
+      "ok": true,
+      "used_url": "https://jijietvbox.lol/tv/wangxiaoer.json",
+      "error": null
+    }
+  ],
+  "merge": {
+    "raw_sites": 1606,
+    "kept_sites": 1255,
+    "dup_sites": 333,
+    "dropped_local": 10,
+    "dropped_empty": 8,
+    "csp_sites": 1294,
+    "maccms_sites": 291,
+    "type4_sites": 3,
+    "sites_with_jar": 1287
+  }
+}
