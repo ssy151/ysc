@@ -1,0 +1,161 @@
+{
+  "description": "影视仓 / TVBox 配置源列表。第一批为早期精选源（肥猫、饭太硬、王二小、老刘备等），第二批为 2026-12 新增的 12 个公开订阅。脚本会自动去重、补全相对地址、给每个 csp_ 站点绑定它所属订阅的 jar。",
+  "update_interval_hours": 12,
+  "sources": [
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "urls": [
+        "http://肥猫.net/tv",
+        "http://肥猫.com/",
+        "https://6296.kstore.vip/facat.json"
+      ]
+    },
+    {
+      "id": "fantaiying",
+      "name": "饭太硬",
+      "urls": [
+        "http://www.饭太硬.net/tv",
+        "http://www.饭太硬.cc/tv",
+        "http://www.饭太硬.xyz/tv"
+      ]
+    },
+    {
+      "id": "wangerxiao",
+      "name": "王二小",
+      "urls": [
+        "https://d.kstore.dev/download/9280/wex.json",
+        "https://9280.kstore.vip/newwex.json",
+        "http://new.王二小放牛娃.top"
+      ]
+    },
+    {
+      "id": "laoliubei",
+      "name": "老刘备",
+      "urls": [
+        "https://raw.liucn.cc/box/m.json"
+      ]
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "urls": [
+        "https://szyyds.cn/tv/x.json"
+      ]
+    },
+    {
+      "id": "ouge",
+      "name": "讴歌",
+      "urls": [
+        "http://tv.nxog.top/m/",
+        "https://欧歌.v.nxog.top/m/"
+      ]
+    },
+    {
+      "id": "4k",
+      "name": "4K小盒子",
+      "urls": [
+        "http://xhztv.top/4k.json",
+        "http://xhztv.top/xhz"
+      ]
+    },
+    {
+      "id": "xiaohezi",
+      "name": "小盒子单仓",
+      "urls": [
+        "http://xhztv.top/xhz"
+      ]
+    },
+    {
+      "id": "shiguang",
+      "name": "拾光多仓",
+      "urls": [
+        "http://xmbjm.fh4u.org/dc.txt"
+      ]
+    },
+    {
+      "id": "tinghao",
+      "name": "挺好分享多仓",
+      "urls": [
+        "http://ztha.top/TVBox/GYCK.json"
+      ]
+    },
+    {
+      "id": "jieluntan",
+      "name": "极恶论坛",
+      "urls": [
+        "https://jijietvbox.lol/jieTVbox/jieluntan.json"
+      ]
+    },
+    {
+      "id": "fty",
+      "name": "fty",
+      "urls": [
+        "https://jijietvbox.lol/tv/fty.json"
+      ]
+    },
+    {
+      "id": "xiaosa",
+      "name": "小撒",
+      "urls": [
+        "https://qist.wyfc.qzz.io/xiaosa/api.json"
+      ]
+    },
+    {
+      "id": "aowu",
+      "name": "嗷呜",
+      "urls": [
+        "https://jijietvbox.lol/tv/aowu.json"
+      ]
+    },
+    {
+      "id": "niuer",
+      "name": "牛儿",
+      "urls": [
+        "https://jijietvbox.lol/tv/niuer.json"
+      ]
+    },
+    {
+      "id": "ctys",
+      "name": "CT影视",
+      "urls": [
+        "https://www.cttv.vip/ys/json/ctys.json"
+      ]
+    },
+    {
+      "id": "xiaohuban",
+      "name": "小湖伴",
+      "urls": [
+        "https://jijietvbox.lol/tv/xiaohuban.json"
+      ]
+    },
+    {
+      "id": "jieluntan_cns",
+      "name": "极恶论坛CNS",
+      "urls": [
+        "https://jijietvbox.lol/jieluntan-cns.json"
+      ]
+    },
+    {
+      "id": "clun",
+      "name": "clun",
+      "urls": [
+        "https://clun.top/box.json"
+      ]
+    },
+    {
+      "id": "cnb_jsm",
+      "name": "CNB-jsm",
+      "urls": [
+        "https://cnb.cool/fish2035/pg/-/git/raw/main/jsm.json"
+      ]
+    },
+    {
+      "id": "wangxiaoer",
+      "name": "王小二",
+      "urls": [
+        "https://jijietvbox.lol/tv/wangxiaoer.json"
+      ]
+    }
+  ]
+}
