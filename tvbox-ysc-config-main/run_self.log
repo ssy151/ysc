@@ -1,0 +1,48 @@
+[FAIL] 肥猫  http://肥猫.net/tv  ->  返回内容不是 TVBox 配置（缺少 sites/spiders/lives 或 urls 字段）
+      (第 1 次失败：HTTPConnectionPool(host='xn--z7x900a.com', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='xn--z7x900a.com', port=80) at 0x2187ecc0050>, 'Connection to xn--z7x900a.com timed out. (connect timeout=45)'))，4s 后重试)
+[FAIL] 肥猫  http://肥猫.com/  ->  HTTPConnectionPool(host='xn--z7x900a.com', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='xn--z7x900a.com', port=80) at 0x2187ecc0a50>, 'Connection to xn--z7x900a.com timed out. (connect timeout=45)'))
+[OK]   肥猫 <- https://6296.kstore.vip/facat.json  (sites=40)
+      (第 1 次失败：Expecting value: line 1 column 1 (char 0)，4s 后重试)
+[FAIL] 饭太硬  http://www.饭太硬.net/tv  ->  Expecting value: line 1 column 1 (char 0)
+      (第 1 次失败：Expecting value: line 1 column 1 (char 0)，4s 后重试)
+[FAIL] 饭太硬  http://www.饭太硬.cc/tv  ->  Expecting value: line 1 column 1 (char 0)
+      (第 1 次失败：HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80): Max retries exceeded with url: /tv (Caused by NameResolutionError("HTTPConnection(host='www.xn--sss604efuw.xyz', port=80): Failed to resolve 'www.xn--sss604efuw.xyz' ([Errno 11001] getaddrinfo failed)"))，4s 后重试)
+[FAIL] 饭太硬  http://www.饭太硬.xyz/tv  ->  HTTPConnectionPool(host='www.xn--sss604efuw.xyz', port=80): Max retries exceeded with url: /tv (Caused by NameResolutionError("HTTPConnection(host='www.xn--sss604efuw.xyz', port=80): Failed to resolve 'www.xn--sss604efuw.xyz' ([Errno 11001] getaddrinfo failed)"))
+[FAIL] 饭太硬  全部地址失败
+      (第 1 次失败：HTTPSConnectionPool(host='d.kstore.dev', port=443): Max retries exceeded with url: /download/9280/wex.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='d.kstore.dev', port=443) at 0x2187ed5afd0>, 'Connection to d.kstore.dev timed out. (connect timeout=45)'))，4s 后重试)
+[FAIL] 王二小  https://d.kstore.dev/download/9280/wex.json  ->  HTTPSConnectionPool(host='d.kstore.dev', port=443): Max retries exceeded with url: /download/9280/wex.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='d.kstore.dev', port=443) at 0x2187ed5b610>, 'Connection to d.kstore.dev timed out. (connect timeout=45)'))
+[OK]   王二小 <- https://9280.kstore.vip/newwex.json  (sites=97)
+[OK]   老刘备 <- https://raw.liucn.cc/box/m.json  (sites=234)
+[OK]   小马 <- https://szyyds.cn/tv/x.json  (sites=62)
+      (第 1 次失败：('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))，4s 后重试)
+[FAIL] 讴歌  http://tv.nxog.top/m/  ->  ('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))
+      (第 1 次失败：HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Max retries exceeded with url: /m/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--dkw0c.v.nxog.top'. (_ssl.c:1032)")))，4s 后重试)
+[FAIL] 讴歌  https://欧歌.v.nxog.top/m/  ->  HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Max retries exceeded with url: /m/ (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--dkw0c.v.nxog.top'. (_ssl.c:1032)")))
+[CACHE] 讴歌  使用上次缓存配置
+[OK]   4K小盒子 <- http://xhztv.top/4k.json  (sites=53)
+[OK]   小盒子单仓 <- http://xhztv.top/xhz  (sites=54)
+[OK]   拾光多仓 <- http://xmbjm.fh4u.org/dc.txt  (sites=0)
+[OK]   挺好分享多仓 <- http://ztha.top/TVBox/GYCK.json  (sites=0)
+[OK]   极恶论坛 <- https://jijietvbox.lol/jieTVbox/jieluntan.json  (sites=192)
+[OK]   fty <- https://jijietvbox.lol/tv/fty.json  (sites=50)
+[OK]   小撒 <- https://qist.wyfc.qzz.io/xiaosa/api.json  (sites=111)
+[OK]   嗷呜 <- https://jijietvbox.lol/tv/aowu.json  (sites=86)
+[OK]   牛儿 <- https://jijietvbox.lol/tv/niuer.json  (sites=63)
+[OK]   CT影视 <- https://www.cttv.vip/ys/json/ctys.json  (sites=126)
+[OK]   小湖伴 <- https://jijietvbox.lol/tv/xiaohuban.json  (sites=84)
+[OK]   极恶论坛CNS <- https://jijietvbox.lol/jieluntan-cns.json  (sites=55)
+      (第 1 次失败：HTTPSConnectionPool(host='clun.top', port=443): Read timed out. (read timeout=45)，4s 后重试)
+[OK]   clun <- https://clun.top/box.json  (sites=100)
+[OK]   CNB-jsm <- https://cnb.cool/fish2035/pg/-/git/raw/main/jsm.json  (sites=77)
+[OK]   王小二 <- https://jijietvbox.lol/tv/wangxiaoer.json  (sites=96)
+C:\Users\Lenovo\AppData\Local\Doubao\User Data\sandbox_runtime\bases\ca52cca8393ceb2a8741a52854fa7fa0\python\Lib\site-packages\urllib3\connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.4kcz.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+C:\Users\Lenovo\AppData\Local\Doubao\User Data\sandbox_runtime\bases\ca52cca8393ceb2a8741a52854fa7fa0\python\Lib\site-packages\urllib3\connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.4kcz.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+[SELF] cz4k  可用 → https://www.4kcz.com
+自建源：探活 1 条，新增 1 条
+阅映精选：M:\DoubaoDownloads\tvbox-agg\tvbox-ysc-config\output\yueying.json（884 站 = 采集 64 + 网页 87 + jar 影视 733，覆盖 18 个订阅；排除 {'script': 52, 'nojs': 0, 'type4': 3, 'other': 3, 'nojar': 5, 'nonvideo': 263, 'local': 37, 'dup_api': 0, 'dup_csp': 1}）
+聚合单仓：M:\DoubaoDownloads\tvbox-agg\tvbox-ysc-config\output\单仓聚合.json（保留 1248 站 / 原始 1592 / 去重 326）
+
+==================================================
+本次更新：20/21 个源成功
